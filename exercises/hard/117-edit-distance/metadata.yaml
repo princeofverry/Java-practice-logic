@@ -1,0 +1,11 @@
+number: 117
+difficulty: hard
+topics: &id001
+- dynamic-programming
+- strings
+tags: *id001
+time: 25m
+companies: []
+pattern: Dynamic Programming (Tabulation)
+prerequisites: []
+next_problem: '118'

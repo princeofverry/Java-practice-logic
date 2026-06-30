@@ -1,0 +1,12 @@
+number: 83
+difficulty: medium
+topics: &id001
+- strings
+- sliding-window
+- hashmap
+tags: *id001
+time: 20m
+companies: []
+pattern: Sliding Window
+prerequisites: []
+next_problem: 084

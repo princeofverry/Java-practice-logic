@@ -1,0 +1,11 @@
+number: 51
+difficulty: easy
+topics: &id001
+- searching
+- arrays
+tags: *id001
+time: 15m
+companies: []
+pattern: Binary Search
+prerequisites: []
+next_problem: '052'

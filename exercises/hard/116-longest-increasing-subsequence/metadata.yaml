@@ -1,0 +1,11 @@
+number: 116
+difficulty: hard
+topics: &id001
+- dynamic-programming
+- binary-search
+tags: *id001
+time: 25m
+companies: []
+pattern: DP with Binary Search / Patience Sorting
+prerequisites: []
+next_problem: '117'

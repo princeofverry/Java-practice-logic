@@ -1,0 +1,11 @@
+number: 98
+difficulty: medium
+topics: &id001
+- strings
+- dynamic-programming
+tags: *id001
+time: 25m
+companies: []
+pattern: Expand Around Center
+prerequisites: []
+next_problem: 099

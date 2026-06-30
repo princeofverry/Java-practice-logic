@@ -1,0 +1,11 @@
+number: 74
+difficulty: easy
+topics: &id001
+- arrays
+- matrix
+tags: *id001
+time: 15m
+companies: []
+pattern: Matrix Multiplication
+prerequisites: []
+next_problem: '075'

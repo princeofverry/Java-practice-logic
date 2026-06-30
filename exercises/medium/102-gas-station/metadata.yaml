@@ -1,0 +1,11 @@
+number: 102
+difficulty: medium
+topics: &id001
+- arrays
+- greedy
+tags: *id001
+time: 20m
+companies: []
+pattern: Greedy / Single Loop Scan
+prerequisites: []
+next_problem: '103'

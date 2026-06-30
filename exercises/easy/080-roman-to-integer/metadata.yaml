@@ -1,0 +1,11 @@
+number: 80
+difficulty: easy
+topics: &id001
+- math
+- strings
+tags: *id001
+time: 15m
+companies: []
+pattern: Right-to-Left Accumulation / Map
+prerequisites: []
+next_problem: ''

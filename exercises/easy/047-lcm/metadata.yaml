@@ -1,0 +1,10 @@
+number: 47
+difficulty: easy
+topics: &id001
+- math
+tags: *id001
+time: 15m
+companies: []
+pattern: GCD derivation
+prerequisites: []
+next_problem: 048

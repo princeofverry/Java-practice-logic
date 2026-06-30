@@ -1,0 +1,11 @@
+number: 49
+difficulty: easy
+topics: &id001
+- sorting
+- arrays
+tags: *id001
+time: 15m
+companies: []
+pattern: Selection Sort / Minimum Selection
+prerequisites: []
+next_problem: '050'

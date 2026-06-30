@@ -1,0 +1,11 @@
+number: 19
+difficulty: beginner
+topics: &id001
+- logic
+- basics
+tags: *id001
+time: 10m
+companies: []
+pattern: Array Return
+prerequisites: []
+next_problem: '020'

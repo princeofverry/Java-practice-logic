@@ -1,0 +1,11 @@
+number: 30
+difficulty: beginner
+topics: &id001
+- logic
+- mapping
+tags: *id001
+time: 10m
+companies: []
+pattern: Mapping / Switch Case
+prerequisites: []
+next_problem: '031'

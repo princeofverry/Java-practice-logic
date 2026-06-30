@@ -1,0 +1,12 @@
+number: 118
+difficulty: hard
+topics: &id001
+- design
+- hashmap
+- doubly-linked-list
+tags: *id001
+time: 30m
+companies: []
+pattern: Design Cache Structure / Doubly Linked List + HashMap
+prerequisites: []
+next_problem: '119'

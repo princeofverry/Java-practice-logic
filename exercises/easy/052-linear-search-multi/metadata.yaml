@@ -1,0 +1,11 @@
+number: 52
+difficulty: easy
+topics: &id001
+- searching
+- arrays
+tags: *id001
+time: 15m
+companies: []
+pattern: Linear Scan
+prerequisites: []
+next_problem: '053'

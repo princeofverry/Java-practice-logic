@@ -1,0 +1,11 @@
+number: 46
+difficulty: easy
+topics: &id001
+- math
+- algorithms
+tags: *id001
+time: 15m
+companies: []
+pattern: Euclidean Algorithm
+prerequisites: []
+next_problem: '047'

@@ -1,0 +1,10 @@
+number: 79
+difficulty: easy
+topics: &id001
+- math
+tags: *id001
+time: 15m
+companies: []
+pattern: Factor Summation
+prerequisites: []
+next_problem: 080

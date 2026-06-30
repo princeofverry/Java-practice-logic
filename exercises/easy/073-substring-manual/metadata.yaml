@@ -1,0 +1,10 @@
+number: 73
+difficulty: easy
+topics: &id001
+- strings
+tags: *id001
+time: 15m
+companies: []
+pattern: String Search / Sliding Window
+prerequisites: []
+next_problem: '074'

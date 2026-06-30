@@ -1,0 +1,10 @@
+number: 71
+difficulty: easy
+topics: &id001
+- strings
+tags: *id001
+time: 15m
+companies: []
+pattern: Frequency Hash / Map
+prerequisites: []
+next_problem: '072'

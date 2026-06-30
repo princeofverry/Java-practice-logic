@@ -1,0 +1,9 @@
+number: ${number_int}
+difficulty: "${difficulty}"
+topics: []
+tags: []
+time: "15m"
+companies: []
+pattern: ""
+prerequisites: []
+next_problem: ""

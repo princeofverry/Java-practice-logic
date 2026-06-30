@@ -1,0 +1,11 @@
+number: 69
+difficulty: easy
+topics: &id001
+- arrays
+- greedy
+tags: *id001
+time: 15m
+companies: []
+pattern: Kadane's variation / Min Tracking
+prerequisites: []
+next_problem: '070'

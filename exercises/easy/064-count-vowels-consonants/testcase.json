@@ -1,0 +1,11 @@
+[
+  {
+    "input": {
+      "s": "Hello World!"
+    },
+    "expected": [
+      3,
+      7
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+number: 33
+difficulty: beginner
+topics: &id001
+- logic
+- basics
+tags: *id001
+time: 10m
+companies: []
+pattern: Conditional Logic
+prerequisites: []
+next_problem: '034'

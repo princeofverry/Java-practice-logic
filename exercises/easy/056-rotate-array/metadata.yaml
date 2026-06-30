@@ -1,0 +1,10 @@
+number: 56
+difficulty: easy
+topics: &id001
+- arrays
+tags: *id001
+time: 15m
+companies: []
+pattern: Three-way Reversal
+prerequisites: []
+next_problem: '057'

@@ -1,0 +1,11 @@
+number: 29
+difficulty: beginner
+topics: &id001
+- logic
+- comparison
+tags: *id001
+time: 10m
+companies: []
+pattern: Boolean Logic
+prerequisites: []
+next_problem: '030'

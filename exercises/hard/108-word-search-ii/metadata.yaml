@@ -1,0 +1,12 @@
+number: 108
+difficulty: hard
+topics: &id001
+- backtracking
+- trie
+- matrix
+tags: *id001
+time: 30m
+companies: []
+pattern: Backtracking + Trie
+prerequisites: []
+next_problem: '109'

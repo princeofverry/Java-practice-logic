@@ -1,0 +1,11 @@
+number: 3
+difficulty: beginner
+topics: &id001
+- strings
+- formatting
+tags: *id001
+time: 10m
+companies: []
+pattern: String Interpolation
+prerequisites: []
+next_problem: '004'

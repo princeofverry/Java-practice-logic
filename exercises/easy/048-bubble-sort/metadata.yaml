@@ -1,0 +1,11 @@
+number: 48
+difficulty: easy
+topics: &id001
+- sorting
+- arrays
+tags: *id001
+time: 15m
+companies: []
+pattern: Bubble Sort / In-place Swap
+prerequisites: []
+next_problem: 049

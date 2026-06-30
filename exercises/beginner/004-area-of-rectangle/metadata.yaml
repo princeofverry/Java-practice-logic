@@ -1,0 +1,11 @@
+number: 4
+difficulty: beginner
+topics: &id001
+- math
+- geometry
+tags: *id001
+time: 5m
+companies: []
+pattern: Basic Math
+prerequisites: []
+next_problem: '005'

@@ -1,0 +1,11 @@
+number: 90
+difficulty: medium
+topics: &id001
+- searching
+- arrays
+tags: *id001
+time: 20m
+companies: []
+pattern: Rotated Binary Search
+prerequisites: []
+next_problem: 091

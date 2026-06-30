@@ -1,0 +1,11 @@
+number: 107
+difficulty: hard
+topics: &id001
+- backtracking
+- recursion
+tags: *id001
+time: 30m
+companies: []
+pattern: Backtracking / Recursion
+prerequisites: []
+next_problem: '108'

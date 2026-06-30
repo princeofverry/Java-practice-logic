@@ -1,0 +1,9 @@
+[
+  {
+    "input": {
+      "base": 5.0,
+      "height": 4.0
+    },
+    "expected": 10.0
+  }
+]

@@ -1,0 +1,10 @@
+number: 70
+difficulty: easy
+topics: &id001
+- strings
+tags: *id001
+time: 10m
+companies: []
+pattern: String Regex / Filtering
+prerequisites: []
+next_problem: '071'

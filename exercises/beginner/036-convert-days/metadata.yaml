@@ -1,0 +1,10 @@
+number: 36
+difficulty: beginner
+topics: &id001
+- math
+tags: *id001
+time: 15m
+companies: []
+pattern: Division & Modulo
+prerequisites: []
+next_problem: '037'

@@ -1,0 +1,11 @@
+number: 9
+difficulty: beginner
+topics: &id001
+- logic
+- arithmetic
+tags: *id001
+time: 10m
+companies: []
+pattern: Switch Case
+prerequisites: []
+next_problem: '010'

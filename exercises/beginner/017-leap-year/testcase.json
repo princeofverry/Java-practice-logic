@@ -1,0 +1,8 @@
+[
+  {
+    "input": {
+      "year": 2000
+    },
+    "expected": true
+  }
+]

@@ -1,0 +1,11 @@
+number: 82
+difficulty: medium
+topics: &id001
+- stack
+- strings
+tags: *id001
+time: 15m
+companies: []
+pattern: Stack Processing
+prerequisites: []
+next_problem: 083

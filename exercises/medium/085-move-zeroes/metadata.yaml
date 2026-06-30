@@ -1,0 +1,11 @@
+number: 85
+difficulty: medium
+topics: &id001
+- arrays
+- two-pointers
+tags: *id001
+time: 15m
+companies: []
+pattern: Two Pointers
+prerequisites: []
+next_problem: 086

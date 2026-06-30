@@ -1,0 +1,11 @@
+number: 18
+difficulty: beginner
+topics: &id001
+- math
+- finance
+tags: *id001
+time: 10m
+companies: []
+pattern: Basic Math
+prerequisites: []
+next_problem: 019

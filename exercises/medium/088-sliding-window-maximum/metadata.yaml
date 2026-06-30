@@ -1,0 +1,12 @@
+number: 88
+difficulty: medium
+topics: &id001
+- sliding-window
+- deque
+- arrays
+tags: *id001
+time: 25m
+companies: []
+pattern: Monotonic Deque
+prerequisites: []
+next_problem: 089

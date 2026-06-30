@@ -1,0 +1,10 @@
+number: 45
+difficulty: easy
+topics: &id001
+- math
+tags: *id001
+time: 15m
+companies: []
+pattern: Math Digit Extraction
+prerequisites: []
+next_problem: '046'

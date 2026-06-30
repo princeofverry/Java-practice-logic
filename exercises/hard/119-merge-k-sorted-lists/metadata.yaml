@@ -1,0 +1,12 @@
+number: 119
+difficulty: hard
+topics: &id001
+- arrays
+- heap
+- sorting
+tags: *id001
+time: 25m
+companies: []
+pattern: Min-Heap Merge
+prerequisites: []
+next_problem: '120'

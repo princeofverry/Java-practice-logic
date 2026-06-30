@@ -1,0 +1,10 @@
+number: 32
+difficulty: beginner
+topics: &id001
+- strings
+tags: *id001
+time: 15m
+companies: []
+pattern: Exception / Array Conversion
+prerequisites: []
+next_problem: '033'

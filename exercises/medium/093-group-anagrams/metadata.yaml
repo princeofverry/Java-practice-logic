@@ -1,0 +1,12 @@
+number: 93
+difficulty: medium
+topics: &id001
+- hashmap
+- strings
+- sorting
+tags: *id001
+time: 20m
+companies: []
+pattern: HashMap Buckets
+prerequisites: []
+next_problem: 094

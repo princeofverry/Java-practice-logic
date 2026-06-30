@@ -1,0 +1,39 @@
+package ${package_name};
+
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
+import static org.assertj.core.api.Assertions.assertThat;
+
+public class SolutionTest {
+
+    @Test
+    @DisplayName("Test case 1: Standard Input")
+    void testCase1() {
+        // TODO: Implement test case
+        // assertThat(Solution.solve()).isEqualTo(expected);
+    }
+
+    @Test
+    @DisplayName("Test case 2: Boundary/Edge Input")
+    void testCase2() {
+        // TODO: Implement test case
+    }
+
+    @Test
+    @DisplayName("Test case 3: Negative/Empty Input")
+    void testCase3() {
+        // TODO: Implement test case
+    }
+
+    @Test
+    @DisplayName("Test case 4: Large Input")
+    void testCase4() {
+        // TODO: Implement test case
+    }
+
+    @Test
+    @DisplayName("Test case 5: Random/Alternative Input")
+    void testCase5() {
+        // TODO: Implement test case
+    }
+}

@@ -1,0 +1,11 @@
+number: 104
+difficulty: medium
+topics: &id001
+- matrix
+- arrays
+tags: *id001
+time: 20m
+companies: []
+pattern: Matrix Marking
+prerequisites: []
+next_problem: '105'

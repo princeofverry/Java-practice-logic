@@ -1,0 +1,11 @@
+number: 120
+difficulty: hard
+topics: &id001
+- arrays
+- binary-search
+tags: *id001
+time: 30m
+companies: []
+pattern: Partitioning Binary Search
+prerequisites: []
+next_problem: ''

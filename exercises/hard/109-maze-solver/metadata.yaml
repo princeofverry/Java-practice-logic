@@ -1,0 +1,12 @@
+number: 109
+difficulty: hard
+topics: &id001
+- graphs
+- bfs
+- matrix
+tags: *id001
+time: 25m
+companies: []
+pattern: BFS / Shortest Path
+prerequisites: []
+next_problem: '110'

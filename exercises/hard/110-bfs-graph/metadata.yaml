@@ -1,0 +1,11 @@
+number: 110
+difficulty: hard
+topics: &id001
+- graphs
+- bfs
+tags: *id001
+time: 20m
+companies: []
+pattern: BFS Traversal
+prerequisites: []
+next_problem: '111'

@@ -1,0 +1,11 @@
+number: 15
+difficulty: beginner
+topics: &id001
+- math
+- loops
+tags: *id001
+time: 10m
+companies: []
+pattern: Digit Extraction
+prerequisites: []
+next_problem: '016'

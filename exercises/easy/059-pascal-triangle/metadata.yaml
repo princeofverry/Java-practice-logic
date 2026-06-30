@@ -1,0 +1,11 @@
+number: 59
+difficulty: easy
+topics: &id001
+- arrays
+- math
+tags: *id001
+time: 15m
+companies: []
+pattern: Dynamic Programming (Bottom-Up)
+prerequisites: []
+next_problem: '060'

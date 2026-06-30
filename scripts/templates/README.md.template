@@ -1,0 +1,41 @@
+# README: ${number} - ${name_title}
+
+## Problem Understanding
+[State the core problem in your own words]
+
+## Observation & Pattern Recognition
+- [Identify key insights, patterns, or constraints]
+
+## Brute Force Approach
+[Describe the naive approach]
+- **Time Complexity:** $O(N)$
+- **Space Complexity:** $O(1)$
+
+## Optimized Approach
+[Describe the optimal approach]
+- **Time Complexity:** $O(\log N)$
+- **Space Complexity:** $O(1)$
+
+## Dry Run
+[Step-by-step trace table or explanation]
+
+## Pseudocode
+```text
+[Write clean pseudocode]
+```
+
+## Complexity Analysis
+- **Time Complexity:** $O(1)$
+- **Space Complexity:** $O(1)$
+
+## Alternative Solutions
+- [Alternatives, e.g. recursion vs iteration]
+
+## Clean Code Tips
+- [Clean code tips, e.g. using primitive types, meaningful naming]
+
+## Interview Discussion & Trade-offs
+- **How interviewer expects you to think**: [Thinking process]
+- **Possible follow-up questions**: [Follow ups]
+- **Common traps**: [Common traps]
+- **Trade-offs**: [Trade offs]

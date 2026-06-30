@@ -1,0 +1,12 @@
+number: 14
+difficulty: beginner
+topics: &id001
+- loops
+- math
+- arrays
+tags: *id001
+time: 15m
+companies: []
+pattern: Loop Filtration
+prerequisites: []
+next_problem: '015'

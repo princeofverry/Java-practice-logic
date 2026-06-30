@@ -1,0 +1,12 @@
+number: 112
+difficulty: hard
+topics: &id001
+- graphs
+- dijkstra
+- greedy
+tags: *id001
+time: 25m
+companies: []
+pattern: Shortest Path (Greedy)
+prerequisites: []
+next_problem: '113'

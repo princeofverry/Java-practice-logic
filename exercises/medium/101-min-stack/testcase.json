@@ -1,0 +1,21 @@
+[
+  {
+    "input": {
+      "ops": [
+        "push",
+        "push",
+        "getMin"
+      ],
+      "vals": [
+        5,
+        2,
+        0
+      ]
+    },
+    "expected": [
+      0,
+      0,
+      2
+    ]
+  }
+]

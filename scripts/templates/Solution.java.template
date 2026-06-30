@@ -1,0 +1,17 @@
+package ${package_name};
+
+/**
+ * Solution for Problem ${number} - ${name_title}
+ */
+public class Solution {
+
+    /**
+     * Solves the problem.
+     * 
+     * @return result of the computation
+     */
+    public static Object solve() {
+        // TODO: Implement solution logic
+        return null;
+    }
+}

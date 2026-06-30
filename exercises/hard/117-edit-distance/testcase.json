@@ -1,0 +1,9 @@
+[
+  {
+    "input": {
+      "word1": "horse",
+      "word2": "ros"
+    },
+    "expected": 3
+  }
+]

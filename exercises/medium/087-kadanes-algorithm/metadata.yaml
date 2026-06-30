@@ -1,0 +1,11 @@
+number: 87
+difficulty: medium
+topics: &id001
+- arrays
+- dynamic-programming
+tags: *id001
+time: 15m
+companies: []
+pattern: Dynamic Programming
+prerequisites: []
+next_problem: 088

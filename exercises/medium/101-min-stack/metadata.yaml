@@ -1,0 +1,11 @@
+number: 101
+difficulty: medium
+topics: &id001
+- stack
+- design
+tags: *id001
+time: 20m
+companies: []
+pattern: Design Stack
+prerequisites: []
+next_problem: '102'

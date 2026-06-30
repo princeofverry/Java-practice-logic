@@ -1,0 +1,8 @@
+[
+  {
+    "input": {
+      "s": "Banana"
+    },
+    "expected": 3
+  }
+]

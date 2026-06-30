@@ -1,0 +1,11 @@
+number: 21
+difficulty: beginner
+topics: &id001
+- loops
+- arrays
+tags: *id001
+time: 10m
+companies: []
+pattern: Array Generation
+prerequisites: []
+next_problem: '022'

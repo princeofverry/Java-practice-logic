@@ -1,0 +1,11 @@
+number: 113
+difficulty: hard
+topics: &id001
+- graphs
+- topological-sort
+tags: *id001
+time: 25m
+companies: []
+pattern: Kahn's Algorithm (BFS)
+prerequisites: []
+next_problem: '114'

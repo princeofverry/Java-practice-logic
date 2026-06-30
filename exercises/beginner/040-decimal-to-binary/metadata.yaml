@@ -1,0 +1,11 @@
+number: 40
+difficulty: beginner
+topics: &id001
+- math
+- logic
+tags: *id001
+time: 15m
+companies: []
+pattern: Number Representation
+prerequisites: []
+next_problem: ''

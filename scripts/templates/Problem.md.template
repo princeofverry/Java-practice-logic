@@ -1,0 +1,56 @@
+# ${number} - ${name_title}
+
+## Difficulty
+${difficulty_title}
+
+## Problem Description
+[Enter problem description here]
+
+## Input Format
+[Describe input format]
+
+## Output Format
+[Describe output format]
+
+## Constraints
+- Time Limit: 1s
+- Space Limit: 256MB
+- [Add algorithmic constraints, e.g., -10^9 <= N <= 10^9]
+
+## Examples
+### Example 1
+**Input:**
+```text
+[Input]
+```
+**Output:**
+```text
+[Output]
+```
+**Explanation:**
+[Explanation]
+
+## Visualizations
+```text
+[Insert ASCII diagram if helpful]
+```
+
+## Hints
+<details>
+<summary>Hint 1</summary>
+[Hint 1 content]
+</details>
+
+<details>
+<summary>Hint 2</summary>
+[Hint 2 content]
+</details>
+
+<details>
+<summary>Hint 3</summary>
+[Hint 3 content]
+</details>
+
+## Follow-up / Challenge
+- **Follow-up**: [Follow-up question]
+- **Challenge**: [Challenge question]

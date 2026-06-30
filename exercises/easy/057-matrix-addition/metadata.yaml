@@ -1,0 +1,11 @@
+number: 57
+difficulty: easy
+topics: &id001
+- arrays
+- matrix
+tags: *id001
+time: 15m
+companies: []
+pattern: 2D Array Iteration
+prerequisites: []
+next_problem: 058

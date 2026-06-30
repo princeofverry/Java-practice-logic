@@ -1,0 +1,11 @@
+number: 77
+difficulty: easy
+topics: &id001
+- strings
+- loops
+tags: *id001
+time: 15m
+companies: []
+pattern: String Building Pattern
+prerequisites: []
+next_problem: 078

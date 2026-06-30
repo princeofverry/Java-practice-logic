@@ -1,0 +1,11 @@
+number: 39
+difficulty: beginner
+topics: &id001
+- logic
+- geometry
+tags: *id001
+time: 10m
+companies: []
+pattern: Inequality logic
+prerequisites: []
+next_problem: '040'

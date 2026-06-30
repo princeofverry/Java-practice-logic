@@ -1,0 +1,11 @@
+number: 99
+difficulty: medium
+topics: &id001
+- arrays
+- heap
+tags: *id001
+time: 20m
+companies: []
+pattern: Min-Heap / Quickselect
+prerequisites: []
+next_problem: '100'

@@ -1,0 +1,10 @@
+number: 97
+difficulty: medium
+topics: &id001
+- arrays
+tags: *id001
+time: 20m
+companies: []
+pattern: In-place Sign Negation
+prerequisites: []
+next_problem: 098

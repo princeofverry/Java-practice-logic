@@ -1,0 +1,11 @@
+number: 100
+difficulty: medium
+topics: &id001
+- hashmap
+- arrays
+tags: *id001
+time: 25m
+companies: []
+pattern: Prefix Sum + HashMap
+prerequisites: []
+next_problem: '101'

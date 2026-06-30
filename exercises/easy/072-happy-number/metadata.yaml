@@ -1,0 +1,11 @@
+number: 72
+difficulty: easy
+topics: &id001
+- math
+- algorithms
+tags: *id001
+time: 15m
+companies: []
+pattern: Floyd's Cycle Detection / Set
+prerequisites: []
+next_problem: '073'

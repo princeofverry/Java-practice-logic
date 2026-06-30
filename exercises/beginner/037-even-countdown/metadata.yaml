@@ -1,0 +1,11 @@
+number: 37
+difficulty: beginner
+topics: &id001
+- loops
+- arrays
+tags: *id001
+time: 15m
+companies: []
+pattern: Loop Generation
+prerequisites: []
+next_problem: 038

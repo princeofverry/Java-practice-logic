@@ -1,0 +1,12 @@
+number: 105
+difficulty: medium
+topics: &id001
+- backtracking
+- recursion
+- algorithms
+tags: *id001
+time: 25m
+companies: []
+pattern: Backtracking / Recursion
+prerequisites: []
+next_problem: ''

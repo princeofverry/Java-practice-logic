@@ -1,0 +1,11 @@
+number: 41
+difficulty: easy
+topics: &id001
+- math
+- logic
+tags: *id001
+time: 15m
+companies: []
+pattern: Math Manipulation
+prerequisites: []
+next_problem: '042'

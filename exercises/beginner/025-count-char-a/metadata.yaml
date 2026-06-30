@@ -1,0 +1,11 @@
+number: 25
+difficulty: beginner
+topics: &id001
+- strings
+- loops
+tags: *id001
+time: 10m
+companies: []
+pattern: String Iteration
+prerequisites: []
+next_problem: '026'

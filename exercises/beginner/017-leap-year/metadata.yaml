@@ -1,0 +1,11 @@
+number: 17
+difficulty: beginner
+topics: &id001
+- logic
+- math
+tags: *id001
+time: 10m
+companies: []
+pattern: Conditional Logic
+prerequisites: []
+next_problem: 018

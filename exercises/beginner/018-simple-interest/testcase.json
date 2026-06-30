@@ -1,0 +1,10 @@
+[
+  {
+    "input": {
+      "principal": 1000.0,
+      "rate": 5.0,
+      "time": 2.0
+    },
+    "expected": 100.0
+  }
+]

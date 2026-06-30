@@ -1,0 +1,11 @@
+number: 50
+difficulty: easy
+topics: &id001
+- sorting
+- arrays
+tags: *id001
+time: 15m
+companies: []
+pattern: Insertion Sort / Element Shifting
+prerequisites: []
+next_problem: '051'

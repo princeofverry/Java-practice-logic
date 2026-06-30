@@ -1,0 +1,11 @@
+number: 103
+difficulty: medium
+topics: &id001
+- matrix
+- arrays
+tags: *id001
+time: 20m
+companies: []
+pattern: Matrix In-place Transpose & Reverse
+prerequisites: []
+next_problem: '104'

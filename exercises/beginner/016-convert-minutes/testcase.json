@@ -1,0 +1,8 @@
+[
+  {
+    "input": {
+      "minutes": 130
+    },
+    "expected": "2h 10m"
+  }
+]

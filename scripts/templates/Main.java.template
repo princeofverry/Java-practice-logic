@@ -1,0 +1,8 @@
+package ${package_name};
+
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Manual testing playground for Problem ${number}: ${name_title}");
+        // Add local experimentation below
+    }
+}

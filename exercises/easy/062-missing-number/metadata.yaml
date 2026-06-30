@@ -1,0 +1,11 @@
+number: 62
+difficulty: easy
+topics: &id001
+- math
+- arrays
+tags: *id001
+time: 15m
+companies: []
+pattern: Mathematical Summation / XOR
+prerequisites: []
+next_problem: '063'

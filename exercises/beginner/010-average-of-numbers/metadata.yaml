@@ -1,0 +1,12 @@
+number: 10
+difficulty: beginner
+topics: &id001
+- arrays
+- math
+- iteration
+tags: *id001
+time: 10m
+companies: []
+pattern: Array Iteration
+prerequisites: []
+next_problem: '011'

@@ -1,0 +1,11 @@
+number: 31
+difficulty: beginner
+topics: &id001
+- math
+- loops
+tags: *id001
+time: 15m
+companies: []
+pattern: Loop Iteration
+prerequisites: []
+next_problem: '032'

@@ -1,0 +1,11 @@
+number: 92
+difficulty: medium
+topics: &id001
+- arrays
+- queue
+tags: *id001
+time: 15m
+companies: []
+pattern: Array Emulation
+prerequisites: []
+next_problem: 093

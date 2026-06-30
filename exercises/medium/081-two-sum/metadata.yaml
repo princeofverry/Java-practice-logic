@@ -1,0 +1,11 @@
+number: 81
+difficulty: medium
+topics: &id001
+- hashmap
+- arrays
+tags: *id001
+time: 15m
+companies: []
+pattern: HashMap Lookup
+prerequisites: []
+next_problem: 082

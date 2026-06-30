@@ -1,0 +1,8 @@
+[
+  {
+    "input": {
+      "s": "   hello    world   "
+    },
+    "expected": "hello world"
+  }
+]

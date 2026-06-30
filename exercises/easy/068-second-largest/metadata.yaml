@@ -1,0 +1,10 @@
+number: 68
+difficulty: easy
+topics: &id001
+- arrays
+tags: *id001
+time: 15m
+companies: []
+pattern: Linear Scan / State Tracking
+prerequisites: []
+next_problem: 069

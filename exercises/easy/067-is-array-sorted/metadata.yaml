@@ -1,0 +1,10 @@
+number: 67
+difficulty: easy
+topics: &id001
+- arrays
+tags: *id001
+time: 10m
+companies: []
+pattern: Linear Comparison Scan
+prerequisites: []
+next_problem: 068

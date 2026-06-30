@@ -1,0 +1,10 @@
+number: 78
+difficulty: easy
+topics: &id001
+- strings
+tags: *id001
+time: 15m
+companies: []
+pattern: String Tokenization / Builder
+prerequisites: []
+next_problem: 079

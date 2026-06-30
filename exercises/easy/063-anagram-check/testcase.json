@@ -1,0 +1,9 @@
+[
+  {
+    "input": {
+      "s": "anagram",
+      "t": "nagaram"
+    },
+    "expected": true
+  }
+]

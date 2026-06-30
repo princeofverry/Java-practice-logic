@@ -1,0 +1,11 @@
+number: 111
+difficulty: hard
+topics: &id001
+- graphs
+- dfs
+tags: *id001
+time: 20m
+companies: []
+pattern: DFS Traversal / Recursion
+prerequisites: []
+next_problem: '112'

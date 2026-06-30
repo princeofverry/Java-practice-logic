@@ -1,0 +1,10 @@
+number: 75
+difficulty: easy
+topics: &id001
+- arrays
+tags: *id001
+time: 15m
+companies: []
+pattern: Math / Single Pass Scan
+prerequisites: []
+next_problem: '076'

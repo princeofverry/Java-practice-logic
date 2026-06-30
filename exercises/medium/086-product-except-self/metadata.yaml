@@ -1,0 +1,10 @@
+number: 86
+difficulty: medium
+topics: &id001
+- arrays
+tags: *id001
+time: 20m
+companies: []
+pattern: Prefix & Suffix Products
+prerequisites: []
+next_problem: 087

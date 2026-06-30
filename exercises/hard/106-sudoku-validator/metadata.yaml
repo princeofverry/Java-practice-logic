@@ -1,0 +1,12 @@
+number: 106
+difficulty: hard
+topics: &id001
+- matrix
+- hashmap
+- logic
+tags: *id001
+time: 25m
+companies: []
+pattern: Matrix Hashing
+prerequisites: []
+next_problem: '107'

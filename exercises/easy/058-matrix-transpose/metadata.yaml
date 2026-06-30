@@ -1,0 +1,11 @@
+number: 58
+difficulty: easy
+topics: &id001
+- arrays
+- matrix
+tags: *id001
+time: 15m
+companies: []
+pattern: Matrix Transposition
+prerequisites: []
+next_problem: 059

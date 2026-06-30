@@ -1,0 +1,9 @@
+[
+  {
+    "input": {
+      "score": 75.0,
+      "attendancePct": 85.0
+    },
+    "expected": true
+  }
+]

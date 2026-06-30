@@ -1,0 +1,11 @@
+number: 66
+difficulty: easy
+topics: &id001
+- arrays
+- algorithms
+tags: *id001
+time: 15m
+companies: []
+pattern: Boyer-Moore Voting Algorithm
+prerequisites: []
+next_problem: '067'

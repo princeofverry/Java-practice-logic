@@ -1,0 +1,11 @@
+number: 43
+difficulty: easy
+topics: &id001
+- strings
+- two-pointers
+tags: *id001
+time: 10m
+companies: []
+pattern: Two Pointers
+prerequisites: []
+next_problem: '044'

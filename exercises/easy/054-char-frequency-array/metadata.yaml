@@ -1,0 +1,11 @@
+number: 54
+difficulty: easy
+topics: &id001
+- strings
+- arrays
+tags: *id001
+time: 15m
+companies: []
+pattern: Counting Array
+prerequisites: []
+next_problem: '055'

@@ -1,0 +1,10 @@
+number: 53
+difficulty: easy
+topics: &id001
+- strings
+tags: *id001
+time: 10m
+companies: []
+pattern: String Iteration
+prerequisites: []
+next_problem: '054'

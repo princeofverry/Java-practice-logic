@@ -1,0 +1,8 @@
+[
+  {
+    "input": {
+      "grade": "A"
+    },
+    "expected": 4.0
+  }
+]

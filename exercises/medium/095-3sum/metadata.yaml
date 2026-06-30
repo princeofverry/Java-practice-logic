@@ -1,0 +1,11 @@
+number: 95
+difficulty: medium
+topics: &id001
+- arrays
+- two-pointers
+tags: *id001
+time: 25m
+companies: []
+pattern: Sort + Two Pointers
+prerequisites: []
+next_problem: 096

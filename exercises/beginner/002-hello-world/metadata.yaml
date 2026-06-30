@@ -1,0 +1,11 @@
+number: 2
+difficulty: beginner
+topics: &id001
+- syntax
+- basics
+tags: *id001
+time: 5m
+companies: []
+pattern: Constant Return
+prerequisites: []
+next_problem: '003'

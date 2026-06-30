@@ -1,0 +1,9 @@
+[
+  {
+    "input": {
+      "base": 2,
+      "exp": 3
+    },
+    "expected": 8
+  }
+]

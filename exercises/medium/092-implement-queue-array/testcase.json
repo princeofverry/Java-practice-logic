@@ -1,0 +1,21 @@
+[
+  {
+    "input": {
+      "ops": [
+        "enqueue",
+        "enqueue",
+        "peek"
+      ],
+      "vals": [
+        5,
+        10,
+        0
+      ]
+    },
+    "expected": [
+      0,
+      0,
+      5
+    ]
+  }
+]

@@ -2,6 +2,8 @@ package exercises.beginner.p002_hello_world;
 
 public class Solution {
   public static String solve() {
-    return "Hello, World!";
+    // TODO: implement
+      return "Hello, World!";
+    // throw new UnsupportedOperationException("Not implemented yet");
   }
 }
